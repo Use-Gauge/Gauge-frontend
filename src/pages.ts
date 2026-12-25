@@ -67,7 +67,7 @@ function index(site: Site): string {
   const columns = periods(metrics(site, site.pools[0] ?? { id: "", asset_a: "", asset_b: "" }));
   return layout("Gauge: did the pool beat holding?", html`
 <h1>Did the pool beat holding?</h1>
-<p class="lead">Put two assets in a Stellar liquidity pool and you earn fees, but you lose a little each time their
+<p class="lead">Put two assets in a Stellar liquidity pool and you earn fees, but you lose when their
 prices drift apart. This shows which one won, for a deposit made some weeks ago and valued
 on ${day(site.snapshot.taken_at)}.</p>
 <div class="table"><table>
@@ -157,10 +157,10 @@ function range(all: Estimates, estimate: Estimate | undefined): Html {
   }
   const share = (v: string) => percent(v).slice(1);
   const { backtest } = all;
+  const pooled = all.model === "pooled";
   return html`<div class="estimate"><p><strong>Estimate, not a measurement.</strong> Against holding, a deposit
 made on ${day(estimate.from.at)} would end ${estimate.horizon_days} days later between
-<strong>${percent(estimate.lower)}</strong> and <strong>${percent(estimate.upper)}</strong>, if the pool behaves as
-it has before.</p>
+<strong>${percent(estimate.lower)}</strong> and <strong>${percent(estimate.upper)}</strong>, if ${pooled ? "pools behave as they have" : "this pool behaves as it has"} before.${pooled ? " Every pool on this site gets the same range, because ranges made for each pool have not clearly done better." : ""}</p>
 <p>These ranges aim to contain ${share(all.stated_coverage)} of results. Tested on ${backtest.outcomes} past results over
 ${backtest.weeks} weeks, they contained ${share(backtest.observed_coverage)}, give or take
 ${share(backtest.standard_error)}. <a href="${AI}">How this is tested</a>.</p></div>`;
