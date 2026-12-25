@@ -1,0 +1,185 @@
+{
+ "pool_id": "03a8b8e1de86b24ba7a183d67b9e163f1c75bd9b7cec3926a89bd68a152df812",
+ "snapshot": {
+  "id": "2026-12-25",
+  "taken_at": "2026-12-25T00:00:00+00:00",
+  "source": "horizon.stellar.org",
+  "content_sha256": "688c61ae12800c6591f7b983e0f0517fdcc694783c2e852592faa3d8cbe1978c",
+  "ledger_low": 59942674,
+  "ledger_high": 66173073
+ },
+ "metrics": [
+  {
+   "metric": "net_pnl",
+   "layer": 2,
+   "since": {
+    "at": "2026-11-27T00:00:00+00:00",
+    "ledger": 65690306
+   },
+   "status": "OK",
+   "value": "-0.0048817",
+   "unit": "fraction",
+   "formula_url": "https://github.com/Use-Gauge/Gauge-core/blob/main/docs/metrics.md#net_pnl"
+  },
+  {
+   "metric": "il",
+   "layer": 2,
+   "since": {
+    "at": "2026-11-27T00:00:00+00:00",
+    "ledger": 65690306
+   },
+   "status": "OK",
+   "value": "-0.0057842",
+   "unit": "fraction",
+   "formula_url": "https://github.com/Use-Gauge/Gauge-core/blob/main/docs/metrics.md#il--impermanent-loss"
+  },
+  {
+   "metric": "fee_yield",
+   "layer": 2,
+   "since": {
+    "at": "2026-11-27T00:00:00+00:00",
+    "ledger": 65690306
+   },
+   "status": "OK",
+   "value": "0.0009077",
+   "unit": "fraction",
+   "formula_url": "https://github.com/Use-Gauge/Gauge-core/blob/main/docs/metrics.md#fee_yield"
+  },
+  {
+   "metric": "net_pnl",
+   "layer": 2,
+   "since": {
+    "at": "2026-09-25T00:00:00+00:00",
+    "ledger": 64601724
+   },
+   "status": "OK",
+   "value": "-0.0006563",
+   "unit": "fraction",
+   "formula_url": "https://github.com/Use-Gauge/Gauge-core/blob/main/docs/metrics.md#net_pnl"
+  },
+  {
+   "metric": "il",
+   "layer": 2,
+   "since": {
+    "at": "2026-09-25T00:00:00+00:00",
+    "ledger": 64601724
+   },
+   "status": "OK",
+   "value": "-0.0023897",
+   "unit": "fraction",
+   "formula_url": "https://github.com/Use-Gauge/Gauge-core/blob/main/docs/metrics.md#il--impermanent-loss"
+  },
+  {
+   "metric": "fee_yield",
+   "layer": 2,
+   "since": {
+    "at": "2026-09-25T00:00:00+00:00",
+    "ledger": 64601724
+   },
+   "status": "OK",
+   "value": "0.0017375",
+   "unit": "fraction",
+   "formula_url": "https://github.com/Use-Gauge/Gauge-core/blob/main/docs/metrics.md#fee_yield"
+  },
+  {
+   "metric": "net_pnl",
+   "layer": 2,
+   "since": {
+    "at": "2026-06-26T00:00:00+00:00",
+    "ledger": 63198555
+   },
+   "status": "OK",
+   "value": "-0.0212896",
+   "unit": "fraction",
+   "formula_url": "https://github.com/Use-Gauge/Gauge-core/blob/main/docs/metrics.md#net_pnl"
+  },
+  {
+   "metric": "il",
+   "layer": 2,
+   "since": {
+    "at": "2026-06-26T00:00:00+00:00",
+    "ledger": 63198555
+   },
+   "status": "OK",
+   "value": "-0.0247057",
+   "unit": "fraction",
+   "formula_url": "https://github.com/Use-Gauge/Gauge-core/blob/main/docs/metrics.md#il--impermanent-loss"
+  },
+  {
+   "metric": "fee_yield",
+   "layer": 2,
+   "since": {
+    "at": "2026-06-26T00:00:00+00:00",
+    "ledger": 63198555
+   },
+   "status": "OK",
+   "value": "0.0035026",
+   "unit": "fraction",
+   "formula_url": "https://github.com/Use-Gauge/Gauge-core/blob/main/docs/metrics.md#fee_yield"
+  },
+  {
+   "metric": "net_pnl",
+   "layer": 2,
+   "since": {
+    "at": "2025-12-26T00:00:00+00:00",
+    "ledger": 60469200
+   },
+   "status": "OK",
+   "value": "-0.1160397",
+   "unit": "fraction",
+   "formula_url": "https://github.com/Use-Gauge/Gauge-core/blob/main/docs/metrics.md#net_pnl"
+  },
+  {
+   "metric": "il",
+   "layer": 2,
+   "since": {
+    "at": "2025-12-26T00:00:00+00:00",
+    "ledger": 60469200
+   },
+   "status": "OK",
+   "value": "-0.1233438",
+   "unit": "fraction",
+   "formula_url": "https://github.com/Use-Gauge/Gauge-core/blob/main/docs/metrics.md#il--impermanent-loss"
+  },
+  {
+   "metric": "fee_yield",
+   "layer": 2,
+   "since": {
+    "at": "2025-12-26T00:00:00+00:00",
+    "ledger": 60469200
+   },
+   "status": "OK",
+   "value": "0.0083318",
+   "unit": "fraction",
+   "formula_url": "https://github.com/Use-Gauge/Gauge-core/blob/main/docs/metrics.md#fee_yield"
+  },
+  {
+   "metric": "hhi",
+   "layer": 2,
+   "status": "UNKNOWN",
+   "reason": "input_not_recorded",
+   "formula_url": "https://github.com/Use-Gauge/Gauge-core/blob/main/docs/metrics.md#hhi-top_holder_share"
+  },
+  {
+   "metric": "top_holder_share",
+   "layer": 2,
+   "status": "UNKNOWN",
+   "reason": "input_not_recorded",
+   "formula_url": "https://github.com/Use-Gauge/Gauge-core/blob/main/docs/metrics.md#hhi-top_holder_share"
+  },
+  {
+   "metric": "max_drawdown",
+   "layer": 2,
+   "status": "UNKNOWN",
+   "reason": "input_not_recorded",
+   "formula_url": "https://github.com/Use-Gauge/Gauge-core/blob/main/docs/metrics.md#max_drawdown"
+  },
+  {
+   "metric": "realised_vol",
+   "layer": 2,
+   "status": "UNKNOWN",
+   "reason": "input_not_recorded",
+   "formula_url": "https://github.com/Use-Gauge/Gauge-core/blob/main/docs/metrics.md#realised_vol"
+  }
+ ]
+}

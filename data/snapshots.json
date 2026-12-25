@@ -1,0 +1,10 @@
+[
+ {
+  "id": "2026-12-25",
+  "taken_at": "2026-12-25T00:00:00+00:00",
+  "source": "horizon.stellar.org",
+  "content_sha256": "688c61ae12800c6591f7b983e0f0517fdcc694783c2e852592faa3d8cbe1978c",
+  "ledger_low": 59942674,
+  "ledger_high": 66173073
+ }
+]
