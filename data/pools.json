@@ -1,0 +1,251 @@
+{
+ "items": [
+  {
+   "id": "a468d41d8e9b8f3c7209651608b74b7db7ac9952dcae0cdf24871d1d9c7b0088",
+   "asset_a": "native",
+   "asset_b": "USDC:GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "fee_bp": 30,
+   "reserve_a": "6243400.8717074",
+   "reserve_b": "748995.2915433",
+   "total_shares": "1585802.1306376"
+  },
+  {
+   "id": "ac3c3766ff4277e6074a843a46cba97a91ff1a9039a0dd0a90c7c98213745c97",
+   "asset_a": "native",
+   "asset_b": "SHX:GDSTRSHXHGJ7ZIVRBXEYE5Q74XUVCUSEKEBR7UCHEUUEK72N7I7KJ6JH",
+   "fee_bp": 30,
+   "reserve_a": "1970759.0441813",
+   "reserve_b": "82654843.9400889",
+   "total_shares": "4176292.6509036"
+  },
+  {
+   "id": "e2a9f5911d196616998717a24bdaae599b957f46948785d3140e58116459dea0",
+   "asset_a": "native",
+   "asset_b": "yXLM:GARDNV3Q7YGT4AKSDF25LT32YSCCW4EV22Y2TV3I2PU2MMXJTEDL5T55",
+   "fee_bp": 30,
+   "reserve_a": "1879645.3050034",
+   "reserve_b": "1885300.8054511",
+   "total_shares": "1872975.6150273"
+  },
+  {
+   "id": "36009c163d095cc05a20f415f9ae2709993c1430506931075376005ada4696d2",
+   "asset_a": "native",
+   "asset_b": "LDEX:GCTAWY73CNMLONWUID7TMJT55NW4MS2MHMW26O222UGG2PRFE6ZXEH7N",
+   "fee_bp": 30,
+   "reserve_a": "894525.6905647",
+   "reserve_b": "135997730909.9617055",
+   "total_shares": "297661249.1220309"
+  },
+  {
+   "id": "4e4c68baf2ea9ef222803b6f2063c08a35b4dd26225ddf08fea54254721f05b8",
+   "asset_a": "native",
+   "asset_b": "BTCLN:GDPKQ2TSNJOFSEE7XSUXPWRP27H6GFGLWD7JCHNEYYWQVGFA543EVBVT",
+   "fee_bp": 30,
+   "reserve_a": "618699.8738123",
+   "reserve_b": "149416856.8070688",
+   "total_shares": "7184660.9867005"
+  },
+  {
+   "id": "59fa1dc57433dcfbd2db7319d26cb3da1f28f2d8095a3ec36ad4ef9cadb0013e",
+   "asset_a": "native",
+   "asset_b": "AQUA:GBNZILSTVQZ4R7IKQDGHYGY2QXL5QOFJYQMXPKWRRM5PAV7Y4M67AQUA",
+   "fee_bp": 30,
+   "reserve_a": "452004.7370484",
+   "reserve_b": "276709849.9899868",
+   "total_shares": "9103346.5588646"
+  },
+  {
+   "id": "3fdb3afae74f0db26bd1b8cbf292743df687dde6d037cbf4790cba37dc63a110",
+   "asset_a": "native",
+   "asset_b": "VELO:GDM4RQUQQUVSKQA7S6EM7XBZP3FCGH4Q7CL6TABQ7B2BEJ5ERARM2M5M",
+   "fee_bp": 30,
+   "reserve_a": "407126.4534100",
+   "reserve_b": "30472525.8281049",
+   "total_shares": "914734.0162457"
+  },
+  {
+   "id": "74eb471f4145a19822ce0e57a1319ee1dbe706f5fed5656eca03fb603eef911f",
+   "asset_a": "native",
+   "asset_b": "BTC:GDPJALI4AZKUU2W426U5WKMAT6CN3AJRPIIRYR2YM54TL2GDWO5O2MZM",
+   "fee_bp": 30,
+   "reserve_a": "367610.7843638",
+   "reserve_b": "0.8928435",
+   "total_shares": "460.4144569"
+  },
+  {
+   "id": "f18e8dbbf99edc6d4cbae9a1cd88aacc90983b2559dd48d2913d256cad34d92e",
+   "asset_a": "native",
+   "asset_b": "XRP:GBXRPL45NPHCVMFFAYZVUVFFVKSIZ362ZXFP7I2ETNQ3QKZMFLPRDTD5",
+   "fee_bp": 30,
+   "reserve_a": "406473.8454318",
+   "reserve_b": "59898.0312484",
+   "total_shares": "118155.5897718"
+  },
+  {
+   "id": "5ad134fceee1a9bf50809b9aa8aafd3d78f2a36c9cd3a4fb5e84fe1359cfdc77",
+   "asset_a": "native",
+   "asset_b": "MTL:GACKTN5DAZGWXRWB2WLM6OPBDHAMT6SJNGLJZPQMEZBUR4JUGBX2UK7V",
+   "fee_bp": 30,
+   "reserve_a": "302620.6437677",
+   "reserve_b": "4925.9811297",
+   "total_shares": "36713.7809226"
+  },
+  {
+   "id": "961aa6a2edc1709c19f2c28351a6a41b3aa187358e0d35c8d679ca7b889c639a",
+   "asset_a": "native",
+   "asset_b": "ETH:GBFXOHVAS43OIWNIO7XLRJAHT3BICFEIKOJLZVXNT572MISM4CMGSOCC",
+   "fee_bp": 30,
+   "reserve_a": "211889.6301764",
+   "reserve_b": "16.2250427",
+   "total_shares": "1381.1129950"
+  },
+  {
+   "id": "4ed8d49dd64134a2a19e8e2f0f035df095dfe6443a487af5018e6974a2065059",
+   "asset_a": "native",
+   "asset_b": "EURMTL:GACKTN5DAZGWXRWB2WLM6OPBDHAMT6SJNGLJZPQMEZBUR4JUGBX2UK7V",
+   "fee_bp": 30,
+   "reserve_a": "181544.4687408",
+   "reserve_b": "20182.7079351",
+   "total_shares": "48018.2384190"
+  },
+  {
+   "id": "d5c5426c3de9ac4e84efe834fe7ff90832bad4c62007238397803c5d826e8cc3",
+   "asset_a": "AMM:GARQ7O5JPBD2DDVEFFZ2LVWH77BYSC7K7RMGI7W5GLRVSWPHZBNGBDOQ",
+   "asset_b": "AQUA:GBNZILSTVQZ4R7IKQDGHYGY2QXL5QOFJYQMXPKWRRM5PAV7Y4M67AQUA",
+   "fee_bp": 30,
+   "reserve_a": "263435.2799816",
+   "reserve_b": "1258815.3601883",
+   "total_shares": "385911.0057230"
+  },
+  {
+   "id": "a4c9aa3095120b31772916fd18aca0f6906752099325deb8f813c2ce8bbd07be",
+   "asset_a": "AMM:GARQ7O5JPBD2DDVEFFZ2LVWH77BYSC7K7RMGI7W5GLRVSWPHZBNGBDOQ",
+   "asset_b": "USDC:GA5ZSEJYB37JRC5AVCIA5MOP4RHTM335X2KGX3IHOJAPP5RE34K4KZVN",
+   "fee_bp": 30,
+   "reserve_a": "1283864.8884917",
+   "reserve_b": "1195.5511264",
+   "total_shares": "27481.4532391"
+  },
+  {
+   "id": "199f77d0163c1c441f84fa75cc16cb7f0f6ba585c84b2d1acdcfbcfccd549312",
+   "asset_a": "AMM:GARQ7O5JPBD2DDVEFFZ2LVWH77BYSC7K7RMGI7W5GLRVSWPHZBNGBDOQ",
+   "asset_b": "yXLM:GARDNV3Q7YGT4AKSDF25LT32YSCCW4EV22Y2TV3I2PU2MMXJTEDL5T55",
+   "fee_bp": 30,
+   "reserve_a": "709595.4530600",
+   "reserve_b": "5531.8251625",
+   "total_shares": "25163.2252538"
+  },
+  {
+   "id": "988355af9fc7278644e991606ee2e19789ed8fcfb17df8b861b752d9eb6d2288",
+   "asset_a": "AMM:GARQ7O5JPBD2DDVEFFZ2LVWH77BYSC7K7RMGI7W5GLRVSWPHZBNGBDOQ",
+   "asset_b": "XRP:GBXRPL45NPHCVMFFAYZVUVFFVKSIZ362ZXFP7I2ETNQ3QKZMFLPRDTD5",
+   "fee_bp": 30,
+   "reserve_a": "773131.8677007",
+   "reserve_b": "889.3538316",
+   "total_shares": "20160.3535321"
+  },
+  {
+   "id": "02e4600ed018740803d22731af181dbb6edb305d0905a14a3ad63260e3c690ed",
+   "asset_a": "native",
+   "asset_b": "eMIL:GC2WZF42EXZXVPVKYJGEZJE2AENQYHBTCXO3JXQMF33UJP33GRF5A2DK",
+   "fee_bp": 30
+  },
+  {
+   "id": "02f143753cb67265eec42b039068dc643e13810ce389d899a9eef6656bf5eb88",
+   "asset_a": "native",
+   "asset_b": "AXL:GD6PQQAIG5FSIBKGM5FH7RUUSKP5V4VT2VWDX5OHDEEZFPPUYAU2RKUR",
+   "fee_bp": 30,
+   "reserve_a": "14.8749149",
+   "reserve_b": "125565.8449733",
+   "total_shares": "1326.9516259"
+  },
+  {
+   "id": "0426a50a1097fc69a77d96b48f99dcdf8427c09c534fce6a25d51abcdc05c0d2",
+   "asset_a": "native",
+   "asset_b": "LP:GAF2F7BJYLGLUVVQ5OXZ5ETAXU4XBYS24LDN3XZ677YRVTCLIXJA35IQ",
+   "fee_bp": 30,
+   "reserve_a": "16.1410507",
+   "reserve_b": "1092.1553891",
+   "total_shares": "40.6618347"
+  },
+  {
+   "id": "0368eee8b5fbf9498166ff6f69b91a2edd73ad0cbb3d5004a794be79f0a2b73e",
+   "asset_a": "native",
+   "asset_b": "X:GAVY2GZ3LRQF6EUMPSXNOARKHAU2WAQSZIRRGRUCU53F7M5QEZC6H2II",
+   "fee_bp": 30,
+   "reserve_a": "146.2599714",
+   "reserve_b": "3382.6701677",
+   "total_shares": "696.6561270"
+  },
+  {
+   "id": "03a8b8e1de86b24ba7a183d67b9e163f1c75bd9b7cec3926a89bd68a152df812",
+   "asset_a": "native",
+   "asset_b": "GRACE:GCXNSZQ6PQ6P5EPULQ5KCQ72IXXYGFATMRLHBQLWKVOPIDAU5LWYTHXZ",
+   "fee_bp": 30,
+   "reserve_a": "164.9882994",
+   "reserve_b": "249512435.5726557",
+   "total_shares": "192304.3372956"
+  },
+  {
+   "id": "04536e5ffb4138455233e3610318efa563730d2b8796477209c8021a5bd86daf",
+   "asset_a": "native",
+   "asset_b": "TRUMPET:GA3VI5ERI2F5OEYGKWYXYXBEZLG4NDO5OCQ3FXI5SJRE2QZUJ7XMM6LW",
+   "fee_bp": 30,
+   "reserve_a": "934.7519985",
+   "reserve_b": "899395436.4523778",
+   "total_shares": "900775.5390340"
+  },
+  {
+   "id": "015b936abb3447ebcc302e54e77d751790683d2a8475e2a3070d694b078ff87c",
+   "asset_a": "native",
+   "asset_b": "RBT:GCMSCRWZ3QBOI6AF75B5ZWDBXOSMIRW4FSBZH5OI65Y4H4GVH7LPSOYS",
+   "fee_bp": 30,
+   "reserve_a": "4640.6772652",
+   "reserve_b": "37017997.8541148",
+   "total_shares": "372291.0287170"
+  },
+  {
+   "id": "02002cb976154f8afc010425aa66b74f26a4269485b652001be9dd75d0aa3c42",
+   "asset_a": "native",
+   "asset_b": "PYUSD:GDQE7IXJ4HUHV6RQHIUPRJSEZE4DRS5WY577O2FY6YQ5LVWZ7JZTU2V5",
+   "fee_bp": 30,
+   "reserve_a": "1426.0092033",
+   "reserve_b": "170.9513075",
+   "total_shares": "433.7171989"
+  },
+  {
+   "id": "08ae2415f00b42f07465c939a756fec88a8c852178e53fa8d284e82514a8a949",
+   "asset_a": "native",
+   "asset_b": "NLT:GAX25ZVO4JVPEDK3R7EUFCGVI5XCOQGMVGQNZVFLGY2RWTBIQBW2ZNLT",
+   "fee_bp": 30,
+   "reserve_a": "6863.1334138",
+   "reserve_b": "5574975428.3274599",
+   "total_shares": "4786100.4190811"
+  },
+  {
+   "id": "507b6ba7676045c579a89d84e77b457e5a9238af73697c5f04b1dde626876306",
+   "asset_a": "native",
+   "asset_b": "MACV:GDAY56STMHCTGW3T6GY6UBRV6OGF6QKL4RI373Y3OS2K5S2IYODNK3KS",
+   "fee_bp": 30
+  },
+  {
+   "id": "e009df1b1c89c4e749541e77346ed1e89f67dc8eed6a3305a8154c1f8f0cce79",
+   "asset_a": "native",
+   "asset_b": "TERENX:GCL6FFYTZ4I3LUVMXA4HHMBIYFALR7WP5F6ACLTPHGLOSEW5EJ2D77MP",
+   "fee_bp": 30
+  },
+  {
+   "id": "912f1e51086b864ec505c8fa24ff8bfca8029055789a88c943569aff3c2c1bd8",
+   "asset_a": "native",
+   "asset_b": "GME:GDIVPKVVP7ZRW63ZKZJWUOG3WNXDOQBCSDSHTJ6FMES5UOBBUSHRX5OB",
+   "fee_bp": 30
+  },
+  {
+   "id": "9698cafd25d72ff73fa3e33daf4f2cda20fa4abeadc126356d497e85f60b2f2a",
+   "asset_a": "native",
+   "asset_b": "WUSD:GDADXXLLLWQPALK7VFVXGY4W3QVFPUKS3UE3XPKSQHGIRPTJOWVCS7PI",
+   "fee_bp": 30
+  }
+ ],
+ "next_cursor": null
+}
